@@ -7,9 +7,9 @@
 - Ce qu'elle doit pouvoir faire ensuite : trouver ce qu'elle cherche en moins de 10 seconde
 
 ## Couleurs
-- Texte : 000000
+- Texte : 333333
 - Fond : FFFFFF
-- Accent (liens, boutons) : 000000
+- Accent (liens, boutons) : 333333
 
 ## Typographie
 - Police : Somic Sans MS
