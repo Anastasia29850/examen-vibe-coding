@@ -19,6 +19,6 @@
 - Tutoiement ou vouvoiement, style des phrases : vouvoiement
 
 ## Ordre de la page d'accueil
-1. horaire d'ouverture et le lieu
+1. horaire d'ouverture
 2. prix
-3. information sur le service et le niveau de compétence dont on a besoin
+3. lieu et information sur le service et le niveau de compétence dont on a besoin
